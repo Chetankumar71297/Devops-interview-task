@@ -40,7 +40,7 @@ project-root/
 
 - Node.js 18+
 - MongoDB running locally or remote URI
-- Redis running locally on port 6379
+- Redis running on upstash on port 6379
 - AWS resources (for real deployment mode):
   - EC2 with Docker + SSM agent + IAM role `AmazonSSMManagedInstanceCore`
   - Lambda function
